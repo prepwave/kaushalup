@@ -20,9 +20,10 @@ window.SITE_CONFIG = {
 
   // Google AdSense Configuration
   adsense: {
-    // Set enabled: true and enter your real ca-pub-... ID once approved/configured
+    // Head verification & Auto Ads script is already live in index.html for ca-pub-5978166715060033.
+    // Set enabled: true once you create real Display Ad Unit Slot IDs below after AdSense approval.
     enabled: false,
-    publisherId: "ca-pub-XXXXXXXXXXXXXXXX",
+    publisherId: "ca-pub-5978166715060033",
     // Maximum policy-safe placements distributed across the entire page (10 of 17 slots)
     // Plus enable Google AdSense "Auto Ads" (Anchor + Vignette) in your AdSense dashboard for highest RPM
     slots: {

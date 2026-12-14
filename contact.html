@@ -88,11 +88,37 @@
           <div class="card" style="background:var(--bg-soft);">
             <h2 style="font-size:1.05rem;margin-top:0;" data-hi="शिकायत अधिकारी (Grievance Officer)" data-en="Grievance Officer">शिकायत अधिकारी (Grievance Officer)</h2>
             <p style="margin:0;line-height:1.7;">
-              <strong data-hi="अधिकारी:" data-en="Officer:">अधिकारी:</strong> <span data-cfg="grievanceOfficerName">Grievance Officer</span><br />
-              <strong data-hi="ईमेल:" data-en="Email:">ईमेल:</strong> <a data-cfg="grievanceEmail" href="mailto:grievance@cmkamalyojana.example.in">grievance@cmkamalyojana.example.in</a><br />
-              <strong data-hi="स्थान:" data-en="Location:">स्थान:</strong> <span data-cfg="grievanceAddress">Lucknow, Uttar Pradesh, India</span>
+              <strong data-hi="अधिकारी:" data-en="Officer:">अधिकारी:</strong> <span data-cfg="grievanceOfficerName">Kaushalendra Singh (Grievance Officer)</span><br />
+              <strong data-hi="ईमेल:" data-en="Email:">ईमेल:</strong> <a data-cfg="grievanceEmail" href="mailto:kaushalendras200@gmail.com">kaushalendras200@gmail.com</a><br />
+              <strong data-hi="स्थान:" data-en="Location:">स्थान:</strong> <span data-cfg="grievanceAddress">Sujabad Padav, Varanasi, Uttar Pradesh, India (221001)</span>
             </p>
           </div>
+        </div>
+
+        <div class="card" style="margin-top:20px;background:var(--bg-soft);">
+          <h2 style="font-size:1.1rem;margin-top:0;" data-hi="संदेश / सुझाव भेजें (Contact Form)" data-en="Send a Message (Contact Form)">संदेश / सुझाव भेजें (Contact Form)</h2>
+          <form id="portalContactForm" class="ad-form-grid" onsubmit="return false;">
+            <div class="form-field">
+              <label for="contactName" data-hi="आपका नाम *" data-en="Your Name *">आपका नाम *</label>
+              <input id="contactName" type="text" required placeholder="उदा. अंकिता वर्मा" />
+            </div>
+            <div class="form-field">
+              <label for="contactEmailInput" data-hi="आपका ईमेल *" data-en="Your Email *">आपका ईमेल *</label>
+              <input id="contactEmailInput" type="email" required placeholder="example@gmail.com" />
+            </div>
+            <div class="form-field full">
+              <label for="contactSubject" data-hi="विषय (Subject) *" data-en="Subject *">विषय (Subject) *</label>
+              <input id="contactSubject" type="text" required placeholder="जानकारी सुधार / सुझाव / शिकायत" />
+            </div>
+            <div class="form-field full">
+              <label for="contactMessage" data-hi="संदेश (Message) *" data-en="Message *">संदेश (Message) *</label>
+              <textarea id="contactMessage" rows="4" required placeholder="अपना संदेश यहाँ लिखें..."></textarea>
+            </div>
+            <div class="form-field full">
+              <button id="contactSubmitBtn" type="submit" class="btn btn-primary" data-hi="संदेश भेजें ✉" data-en="Send Message ✉">संदेश भेजें ✉</button>
+              <p id="contactFormStatus" class="text-sm" style="margin:8px 0 0;color:var(--emerald);display:none;"></p>
+            </div>
+          </form>
         </div>
 
         <p class="text-sm text-muted" style="margin-top:16px;" data-hi="नोट: यह पोर्टल सरकारी आवेदन फॉर्म या लाभार्थी सहायता राशि से संबंधित व्यक्तिगत शिकायतों का निस्तारण नहीं करता है। योजना आवेदन से जुड़ी शिकायत के लिए कृपया उत्तर प्रदेश सरकार के जनसुनवाई पोर्टल (jansunwai.up.nic.in) या नजदीकी विकास भवन/CSC से संपर्क करें।" data-en="Note: This independent portal cannot process government scheme applications or beneficiary payments. For official scheme grievances, please use Uttar Pradesh Jansunwai (jansunwai.up.nic.in) or visit your nearest Vikas Bhawan / CSC.">

@@ -43,5 +43,27 @@
     if (menuBtn && drawer) {
       menuBtn.addEventListener("click", () => drawer.classList.toggle("open"));
     }
+
+    const contactForm = document.getElementById("portalContactForm");
+    if (contactForm) {
+      contactForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        const cfg = window.SITE_CONFIG || {};
+        const to = cfg.contactEmail || "kaushalendras200@gmail.com";
+        const name = (document.getElementById("contactName").value || "").trim();
+        const email = (document.getElementById("contactEmailInput").value || "").trim();
+        const subject = (document.getElementById("contactSubject").value || "").trim();
+        const msg = (document.getElementById("contactMessage").value || "").trim();
+        const statusEl = document.getElementById("contactFormStatus");
+        const mailtoUrl = `mailto:${encodeURIComponent(to)}?subject=${encodeURIComponent("[KaushalUP] " + subject)}&body=${encodeURIComponent("Name: " + name + "\nEmail: " + email + "\n\n" + msg)}`;
+        if (statusEl) {
+          statusEl.style.display = "block";
+          statusEl.textContent = currentLang === "hi"
+            ? "धन्यवाद! आपका ईमेल ऐप खुल रहा है — आप सीधे " + to + " पर भी संदेश भेज सकते हैं।"
+            : "Thank you! Opening your email client — you can also write directly to " + to + ".";
+        }
+        window.location.href = mailtoUrl;
+      });
+    }
   });
 })();

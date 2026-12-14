@@ -12,11 +12,11 @@ window.SITE_CONFIG = {
 
   // Indian Web Compliance (IT Rules 2021 & DPDP Act 2023)
   publisherName: "Kaushalendra Singh & Editorial Team",
-  contactEmail: "contact@kaushalup.in",
-  grievanceOfficerName: "Grievance Officer (CM Kamal Info Portal)",
-  grievanceEmail: "grievance@kaushalup.in",
-  grievanceAddress: "Lucknow, Uttar Pradesh, India",
-  jurisdiction: "Lucknow, Uttar Pradesh, India",
+  contactEmail: "kaushalendras200@gmail.com",
+  grievanceOfficerName: "Kaushalendra Singh (Grievance Officer)",
+  grievanceEmail: "kaushalendras200@gmail.com",
+  grievanceAddress: "Sujabad Padav, Varanasi, Uttar Pradesh, India (221001)",
+  jurisdiction: "Uttar Pradesh, India",
 
   // Google AdSense Configuration
   adsense: {

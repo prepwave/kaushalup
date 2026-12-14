@@ -509,8 +509,8 @@ window.KAMAL_DATA = {
         en: "9. What is the official helpline number and status tracking link?"
       },
       a: {
-        hi: "समर्पित CM कमल योजना हेल्पलाइन और ऑनलाइन स्टेटस ट्रैकिंग लिंक: जानकारी सत्यापित नहीं है (Information Not Verified)। सामान्य शिकायत या मार्गदर्शन के लिए आप यूपी सीएम हेल्पलाइन 1076 या अपने ग्राम सचिवालय / ब्लॉक कार्यालय से संपर्क कर सकते हैं।",
-        en: "Dedicated helpline & online status tracking URL: Information Not Verified (not yet released). For general UP citizen assistance, you may contact UP CM Helpline 1076 or your local Gram Sachivalaya / Block office."
+        hi: "आवेदन की स्थिति जांचने के लिए आधिकारिक पोर्टल https://cmkamal.up.gov.in/ पर 'आवेदन की स्थिति' व 'सहायता: हेल्पलाइन' विकल्प उपलब्ध हैं। सामान्य सहायता के लिए यूपी सीएम हेल्पलाइन 1076 या अपने ग्राम सचिवालय / ब्लॉक कार्यालय से भी संपर्क कर सकते हैं।",
+        en: "To check application status, use the 'Application Status' and 'Helpline' options on the official portal https://cmkamal.up.gov.in/. For general assistance, you may also contact UP CM Helpline 1076 or your local Gram Sachivalaya / Block office."
       }
     },
     {

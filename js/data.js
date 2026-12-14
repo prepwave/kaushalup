@@ -385,7 +385,7 @@ window.KAMAL_DATA = {
       }
     },
     {
-      date: { hi: "14 दिसंबर 2026 (अपेक्षित)", en: "14 December 2026 (Expected)" },
+      date: { hi: "15 दिसंबर 2026 (आवेदन प्रारंभ)", en: "15 December 2026 (Applications Open)" },
       tag: { hi: "शिविर एवं आवेदन", en: "Application Camps" },
       title: {
         hi: "ग्राम सचिवालय, नगर निकाय और सीएससी पर विशेष आवेदन शिविर प्रारंभ",

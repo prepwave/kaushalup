@@ -98,19 +98,16 @@ button {
 .disclaimer-topbar {
   background: linear-gradient(90deg, #7c2d12 0%, #9a3412 50%, #7c2d12 100%);
   color: #fff7ed;
-  font-size: 0.78rem;
+  font-size: 0.68rem;
   font-weight: 600;
-  padding: 7px 12px;
+  padding: 4px 10px;
   text-align: center;
+  line-height: 1.35;
   letter-spacing: 0.01em;
 }
 
 .disclaimer-topbar span {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  justify-content: center;
-  flex-wrap: wrap;
+  display: inline;
 }
 
 .site-header {
@@ -2109,16 +2106,25 @@ button {
 
 .consent-banner {
   position: fixed;
-  left: 16px;
-  right: 16px;
-  bottom: 16px;
+  left: 10px;
+  right: 10px;
+  bottom: 58px;
   z-index: 95;
   background: #ffffff;
   border: 1px solid #cbd5e1;
-  border-top: 4px solid var(--saffron, #ea580c);
-  border-radius: 14px;
-  box-shadow: 0 18px 40px rgba(15, 23, 42, 0.22);
-  padding: 16px 18px;
+  border-top: 3px solid var(--saffron, #ea580c);
+  border-radius: 10px;
+  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.18);
+  padding: 9px 12px;
+}
+@media (min-width: 768px) {
+  .consent-banner {
+    left: auto;
+    right: 16px;
+    bottom: 16px;
+    max-width: 540px;
+    padding: 10px 14px;
+  }
 }
 .consent-banner.hidden {
   display: none;
@@ -2130,16 +2136,16 @@ button {
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 14px;
+  gap: 8px 12px;
 }
 .consent-banner-text {
-  flex: 1 1 320px;
-  font-size: 0.84rem;
-  line-height: 1.5;
+  flex: 1 1 210px;
+  font-size: 0.74rem;
+  line-height: 1.4;
   color: #334155;
 }
 .consent-banner-text p {
-  margin: 4px 0 0;
+  margin: 0;
 }
 .consent-banner-text a {
   color: var(--saffron, #ea580c);
@@ -2147,8 +2153,13 @@ button {
 }
 .consent-banner-actions {
   display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
+  flex-wrap: nowrap;
+  gap: 6px;
+}
+.consent-banner-actions .btn {
+  padding: 5px 10px;
+  font-size: 0.72rem;
+  border-radius: 7px;
 }
 
 .adsense-live-wrap {

@@ -1348,9 +1348,25 @@
     const menuBtn = document.getElementById("mobileMenuBtn");
     const drawer = document.getElementById("mobileDrawer");
     if (menuBtn && drawer) {
-      menuBtn.addEventListener("click", () => drawer.classList.toggle("open"));
+      let openScrollY = 0;
+      menuBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const willOpen = !drawer.classList.contains("open");
+        drawer.classList.toggle("open", willOpen);
+        if (willOpen) openScrollY = window.scrollY;
+      });
       drawer.querySelectorAll("a").forEach((a) => {
         a.addEventListener("click", () => drawer.classList.remove("open"));
+      });
+      window.addEventListener("scroll", () => {
+        if (drawer.classList.contains("open") && Math.abs(window.scrollY - openScrollY) > 10) {
+          drawer.classList.remove("open");
+        }
+      }, { passive: true });
+      document.addEventListener("click", (e) => {
+        if (drawer.classList.contains("open") && !drawer.contains(e.target) && !menuBtn.contains(e.target)) {
+          drawer.classList.remove("open");
+        }
       });
     }
 

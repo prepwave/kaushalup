@@ -808,6 +808,12 @@
 
   function renderRealAdSenseSlot(host, slotId) {
     const label = currentLang === "hi" ? "विज्ञापन" : "Advertisement";
+    if (host.dataset.adsenseRendered === "1") {
+      const lblEl = host.querySelector(".adsense-live-label");
+      if (lblEl) lblEl.textContent = label;
+      return;
+    }
+    host.dataset.adsenseRendered = "1";
     host.innerHTML = `
       <div class="adsense-live-wrap">
         <span class="adsense-live-label">${label}</span>

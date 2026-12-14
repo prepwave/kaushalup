@@ -59,8 +59,8 @@
         if (statusEl) {
           statusEl.style.display = "block";
           statusEl.textContent = currentLang === "hi"
-            ? "धन्यवाद! आपका ईमेल ऐप खुल रहा है — आप सीधे " + to + " पर भी संदेश भेज सकते हैं।"
-            : "Thank you! Opening your email client — you can also write directly to " + to + ".";
+            ? "धन्यवाद! आपका संदेश भेजने के लिए ईमेल क्लाइंट खुल रहा है।"
+            : "Thank you! Opening your email client to send your message.";
         }
         window.location.href = mailtoUrl;
       });

@@ -412,12 +412,12 @@ window.KAMAL_DATA = {
       date: { hi: "आधिकारिक सूचना चेतावनी", en: "Portal Status Alert" },
       tag: { hi: "सत्यापन स्थिति", en: "Verification Status" },
       title: {
-        hi: "आधिकारिक वेबसाइट पोर्टल एवं हेल्पलाइन: जानकारी सत्यापित नहीं है (Not Verified)",
-        en: "Dedicated Online Portal & Helpline: Information Not Verified"
+        hi: "आधिकारिक वेबसाइट पोर्टल लाइव: cmkamal.up.gov.in",
+        en: "Official Portal Live: cmkamal.up.gov.in"
       },
       text: {
-        hi: "अभी तक योजना के लिए कोई अलग समर्पित ऑनलाइन पोर्टल या टोल-फ्री नंबर जारी नहीं हुआ है। किसी भी फर्जी वेबसाइट पर शुल्क या ओटीपी साझा न करें।",
-        en: "No standalone official portal URL or dedicated toll-free helpline has been launched yet. Do not pay fees or share OTPs on unverified websites."
+        hi: "मुख्यमंत्री कमल योजना का आधिकारिक सरकारी पोर्टल https://cmkamal.up.gov.in/ (आवेदन फॉर्म: /Apply/Aavedan.aspx) लाइव है। केवल .gov.in वेबसाइट पर ही आधार/OTP दर्ज करें।",
+        en: "The official UP Government portal is live at https://cmkamal.up.gov.in/ (application form: /Apply/Aavedan.aspx). Only enter Aadhaar/OTP on official .gov.in portals."
       }
     }
   ],
@@ -479,8 +479,8 @@ window.KAMAL_DATA = {
         en: "6. Has a dedicated official online portal been launched?"
       },
       a: {
-        hi: "जानकारी सत्यापित नहीं है (Information Not Verified) — अभी तक राज्य सरकार द्वारा कोई अलग समर्पित ऑनलाइन वेबसाइट या पोर्टल जारी नहीं किया गया है। आवेदन मुख्य रूप से ग्राम सचिवालय, नगर निकाय और CSC शिविरों (ऑफलाइन/सहायता-प्राप्त माध्यम) से लिए जाने की जानकारी है।",
-        en: "Information Not Verified — No dedicated standalone official website has been launched yet. Applications are primarily handled via local Gram Sachivalaya, Urban Local Body, and CSC camps."
+        hi: "हाँ, आधिकारिक सरकारी पोर्टल https://cmkamal.up.gov.in/ एवं ऑनलाइन आवेदन लिंक https://cmkamal.up.gov.in/Apply/Aavedan.aspx लाइव है। पोर्टल पर 4 चरणों (आधार UIDAI e-KYC, वोटर आईडी EPIC/फॉर्म-6 सत्यापन, पता व व्यवसाय सेक्टर चयन, और स्व-घोषणा + मोबाइल OTP) से आवेदन किया जा सकता है।",
+        en: "Yes, the official UP Government portal is live at https://cmkamal.up.gov.in/ (online form: https://cmkamal.up.gov.in/Apply/Aavedan.aspx). You can apply in 4 steps: Aadhaar UIDAI e-KYC, Voter ID EPIC/Form-6 verification, address & business sector selection, and self-declaration + mobile OTP."
       }
     },
     {

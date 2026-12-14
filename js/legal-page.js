@@ -49,7 +49,7 @@
       contactForm.addEventListener("submit", (e) => {
         e.preventDefault();
         const cfg = window.SITE_CONFIG || {};
-        const to = cfg.contactEmail || "kaushalendras200@gmail.com";
+        const to = cfg.contactEmail || "support@kaushalup.in";
         const name = (document.getElementById("contactName").value || "").trim();
         const email = (document.getElementById("contactEmailInput").value || "").trim();
         const subject = (document.getElementById("contactSubject").value || "").trim();

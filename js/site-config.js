@@ -11,11 +11,11 @@ window.SITE_CONFIG = {
   siteUrl: "https://kaushalup.in",
 
   // Indian Web Compliance (IT Rules 2021 & DPDP Act 2023)
-  publisherName: "Kaushalendra Singh & Editorial Team",
-  contactEmail: "kaushalendras200@gmail.com",
-  grievanceOfficerName: "Kaushalendra Singh (Grievance Officer)",
-  grievanceEmail: "kaushalendras200@gmail.com",
-  grievanceAddress: "Sujabad Padav, Varanasi, Uttar Pradesh, India (221001)",
+  publisherName: "KaushalUP Editorial Team",
+  contactEmail: "support@kaushalup.in",
+  grievanceOfficerName: "Grievance Officer (KaushalUP Portal)",
+  grievanceEmail: "grievance@kaushalup.in",
+  grievanceAddress: "Uttar Pradesh, India",
   jurisdiction: "Uttar Pradesh, India",
 
   // Google AdSense Configuration

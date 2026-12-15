@@ -849,6 +849,22 @@
       });
       const stickyBar = document.getElementById("stickyMobileAd");
       if (stickyBar) stickyBar.classList.add("hidden");
+      document.body.style.paddingBottom = "0";
+      return;
+    }
+
+    if (!ADSENSE_CFG.showHouseAds && !isAdManagerQuery) {
+      hosts.forEach((host) => {
+        host.innerHTML = "";
+        if (host.parentElement && host.parentElement.classList.contains("ad-wrapper")) {
+          host.parentElement.style.display = "none";
+        } else {
+          host.style.display = "none";
+        }
+      });
+      const stickyBar = document.getElementById("stickyMobileAd");
+      if (stickyBar) stickyBar.classList.add("hidden");
+      document.body.style.paddingBottom = "0";
       return;
     }
 
@@ -1301,9 +1317,9 @@
     initAnnouncementControls();
     renderFaqs();
     initAdManager();
-    if (randomAdsMode) shuffleAllAdSlots();
+    if (randomAdsMode && (ADSENSE_CFG.showHouseAds || isAdManagerQuery)) shuffleAllAdSlots();
     else renderAllAdSlots();
-    startAdRotation();
+    if (ADSENSE_CFG.showHouseAds || isAdManagerQuery) startAdRotation();
 
     // Language toggle
     const langBtn = document.getElementById("langToggleBtn");

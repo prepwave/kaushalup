@@ -87,14 +87,14 @@
 
     track.innerHTML = DATA.heroSlides
       .map(
-        (s) => `
+        (s, idx) => `
       <div class="hero-slide">
-        <img class="hero-bg" src="${s.image}" alt="${t(s.title)}" loading="eager" />
+        <img class="hero-bg" src="${s.image}" alt="${t(s.title)}" loading="${idx === 0 ? "eager" : "lazy"}" />
         <div class="hero-overlay"></div>
         <div class="container hero-content">
           <div>
             <div class="hero-pill">✦ ${t(s.pill)}</div>
-            <h1 class="hero-title">${t(s.title)}</h1>
+            <${idx === 0 ? "h1" : "h2"} class="hero-title">${t(s.title)}</${idx === 0 ? "h1" : "h2"}>
             <p class="hero-subtitle">${t(s.subtitle)}</p>
             <div class="hero-cta-row">
               <a class="btn btn-primary" href="${s.ctaPrimary.href}">${t(s.ctaPrimary)} →</a>

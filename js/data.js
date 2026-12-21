@@ -50,7 +50,7 @@ window.KAMAL_DATA = {
       stats: [
         { val: "11 दिस. 2026", lbl: { hi: "आधिकारिक घोषणा तिथि", en: "Announcement Date" } },
         { val: "14 दिस. 2026", lbl: { hi: "शिविर प्रारंभ (अपेक्षित)", en: "Camp Rollout Start (Expected)" } },
-        { val: "25 दिस. 2026", lbl: { hi: "प्रथम किस्त वितरण लक्ष्य", en: "1st Installment Target" } },
+        { val: "22 दिस. 2026", lbl: { hi: "प्रथम किस्त वितरण (संभावित)", en: "1st Installment (Expected)" } },
         { val: "₹0 (निःशुल्क)", lbl: { hi: "आवेदन शुल्क", en: "Application Fee" } }
       ]
     },

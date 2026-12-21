@@ -188,17 +188,8 @@
 
     lightboxList = filtered;
 
-    const adBannerHtml = `
-      <div class="gallery-card" style="cursor:default; border:none; background:transparent; box-shadow:none; padding:0;">
-        <div class="ad-slot-host" data-ad-slot="in-gallery" data-ad-layout="vertical" style="height:100%;"></div>
-      </div>
-    `;
-
     let html = "";
     filtered.forEach((img, idx) => {
-      if (idx === 3) {
-        html += adBannerHtml;
-      }
       html += `
         <article class="gallery-card" data-gallery-idx="${idx}" tabindex="0" role="button" aria-label="${t(img.title)}">
           <div class="gallery-img-wrap">
@@ -297,15 +288,8 @@
         ? DATA.videos
         : DATA.videos.filter((v) => v.category === activeVideoFilter);
 
-    const videoAdHtml = `
-      <div class="ad-slot-host" data-ad-slot="in-video" data-ad-layout="vertical"></div>
-    `;
-
     let html = "";
     filtered.forEach((v, idx) => {
-      if (idx === 3) {
-        html += videoAdHtml;
-      }
       html += `
         <article class="video-card">
           <div class="video-thumb-box" data-video-id="${v.id}" role="button" tabindex="0" aria-label="${t(v.title)}">

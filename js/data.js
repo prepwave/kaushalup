@@ -397,6 +397,18 @@ window.KAMAL_DATA = {
       }
     },
     {
+      date: { hi: "21 दिसंबर 2026 (नया किसान अपडेट)", en: "21 December 2026 (New Farmer Update)" },
+      tag: { hi: "किसान ₹5,000 प्रस्ताव", en: "Farmers ₹5,000 Proposal" },
+      title: {
+        hi: "UP के किसानों को मिल सकते हैं ₹5,000 — पूरक बजट में ₹12,500 करोड़ का प्रावधान",
+        en: "UP Farmers May Get ₹5,000 — ₹12,500 Crore Provision in Supplementary Budget"
+      },
+      text: {
+        hi: "मीडिया रिपोर्ट्स के अनुसार CM किसान कल्याण योजना प्रस्ताव के तहत पात्र किसानों को सालाना ₹5,000 (PM-KISAN के साथ कुल ₹11,000) दिए जाने की चर्चा है। अभी यह प्रस्ताव स्तर पर है; Farmer ID / फार्मर रजिस्ट्री व DBT बैंक खाता तैयार रखें।",
+        en: "Per media reports, a ₹5,000 annual grant for UP farmers (₹11,000 combined with PM-KISAN) is at the proposal/budget stage. Keep Farmer ID/Registry and DBT bank seeding ready while awaiting official orders."
+      }
+    },
+    {
       date: { hi: "20 दिसंबर 2026 (ताजा आंकड़े)", en: "20 December 2026 (Latest Stats)" },
       tag: { hi: "2.01 करोड़+ आवेदन", en: "2.01 Crore+ Applications" },
       title: {
@@ -553,6 +565,16 @@ window.KAMAL_DATA = {
       a: {
         hi: "मीडिया रिपोर्ट्स (20 दिसंबर 2026) के अनुसार यूपी में अब तक 2.01 करोड़ से अधिक आवेदन भरे जा चुके हैं। प्रमुख जिलों में प्रयागराज, सीतापुर (3 लाख+ रजिस्ट्रेशन), लखीमपुर खीरी, आगरा, जौनपुर, बरेली, कुशीनगर, हरदोई, गोरखपुर और आजमगढ़ आगे रहे हैं (अलीगढ़ में ~60 हजार व रायबरेली में ~35 हजार रिपोर्टेड)। सभी 75 जिलों का ताज़ा आधिकारिक डेटा अभी सार्वजनिक पोर्टल पर उपलब्ध नहीं है — सटीक स्थिति के लिए cmkamal.up.gov.in या जिला कार्यालय देखें।",
         en: "Per Dec 20, 2026 media reports, over 2.01 crore applications have been submitted across Uttar Pradesh. Leading districts include Prayagraj, Sitapur (3L+ registrations), Lakhimpur Kheri, Agra, Jaunpur, Bareilly, Kushinagar, Hardoi, Gorakhpur, and Azamgarh (Aligarh ~60k, Raebareli ~35k reported). Full real-time data for all 75 districts is not yet public; check cmkamal.up.gov.in or district offices for official figures."
+      }
+    },
+    {
+      q: {
+        hi: "13. क्या UP के किसानों को भी ₹5,000 दिए जा रहे हैं (CM किसान कल्याण योजना)?",
+        en: "13. Are UP farmers also being given ₹5,000 (CM Kisan Kalyan Yojana)?"
+      },
+      a: {
+        hi: "मीडिया रिपोर्ट्स (दिसंबर 2026) के अनुसार यूपी सरकार ने पूरक बजट में ₹12,500 करोड़ के प्रावधान के तहत पात्र किसानों को सालाना ₹5,000 (PM-KISAN ₹6,000 के साथ कुल ₹11,000) देने का प्रस्ताव रखा है। अभी आधिकारिक अधिसूचना व भुगतान तिथि जारी नहीं हुई है — अपनी Farmer ID (फार्मर रजिस्ट्री), PM-KISAN e-KYC और आधार-सीडेड बैंक खाता तैयार रखें।",
+        en: "Per Dec 2026 reports, UP's supplementary budget includes a ₹12,500 Cr proposal to provide ₹5,000/year to eligible farmers (₹11,000 total with PM-KISAN). Official notification and payout dates are awaited — keep Farmer ID (Registry), PM-KISAN e-KYC, and Aadhaar-seeded bank account ready."
       }
     }
   ],

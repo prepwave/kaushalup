@@ -522,6 +522,16 @@ window.KAMAL_DATA = {
         hi: "नहीं। यह एक स्वतंत्र नागरिक सूचनात्मक पोर्टल (Independent Informational Portal) है, जो सत्यापित समाचारों और सार्वजनिक दस्तावेजों के आधार पर नागरिकों को सही जानकारी उपलब्ध कराने के उद्देश्य से बनाया गया है।",
         en: "No. This is an independent informational portal created solely to help citizens access verified news and scheme information, and is not affiliated with any government agency."
       }
+    },
+    {
+      q: {
+        hi: "11. क्या CM कमल योजना का ऑनलाइन फॉर्म भरने के बाद भी कहीं हार्ड कॉपी जमा करनी होती है?",
+        en: "11. Do I need to submit a hard copy anywhere after submitting the CM Kamal Yojana online form?"
+      },
+      a: {
+        hi: "नहीं। cmkamal.up.gov.in पर ऑनलाइन फॉर्म सफलतापूर्वक सबमिट हो जाने के बाद अलग से कहीं हार्ड कॉपी या रसीद जमा करने की ज़रूरत नहीं है — सत्यापन (Verification) ऑनलाइन स्तर पर ही होता है। अपनी CMKAMAL आवेदन संख्या सुरक्षित रखें, पोर्टल पर स्टेटस चेक करते रहें और बैंक खाते में DBT (आधार सीडिंग) चालू रखें। केवल ऑफलाइन कागज़ी फॉर्म भरने या स्टेटस में त्रुटि/नाम मिसमैच होने पर ही CSC, ग्राम पंचायत सचिवालय/नगर निकाय या ब्लॉक/तहसील (BDO/SDM) में संपर्क करना होता है।",
+        en: "No. After successfully submitting the online form on cmkamal.up.gov.in, you do not need to submit a hard copy or receipt anywhere — verification is handled online. Keep your CMKAMAL acknowledgment number safe, check your status periodically, and ensure DBT (Aadhaar seeding) is active in your bank account. Offline visits to CSC, Gram Panchayat/Urban Local Body, or Block/Tehsil (BDO/SDM) are only needed if you filled a paper form or if your status shows an error or name mismatch."
+      }
     }
   ],
 

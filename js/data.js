@@ -397,6 +397,18 @@ window.KAMAL_DATA = {
       }
     },
     {
+      date: { hi: "20 दिसंबर 2026 (ताजा आंकड़े)", en: "20 December 2026 (Latest Stats)" },
+      tag: { hi: "2.01 करोड़+ आवेदन", en: "2.01 Crore+ Applications" },
+      title: {
+        hi: "20 दिसंबर तक 2.01 करोड़ से अधिक आवेदन दर्ज — प्रयागराज, सीतापुर व लखीमपुर खीरी सबसे आगे",
+        en: "Over 2.01 Crore Applications Recorded by 20 Dec — Prayagraj, Sitapur & Lakhimpur Kheri Lead"
+      },
+      text: {
+        hi: "मीडिया रिपोर्ट्स (सीएम सलाहकार अवनीश कुमार अवस्थी के हवाले से) के अनुसार 20 दिसंबर 2026 तक 2.01 करोड़+ फॉर्म भरे जा चुके हैं। प्रमुख जिलों में प्रयागराज, सीतापुर (3 लाख+), लखीमपुर खीरी, आगरा, जौनपुर, बरेली, कुशीनगर, हरदोई, गोरखपुर व आजमगढ़ शामिल हैं।",
+        en: "Per media reports citing CM Advisor Avnish Kumar Awasthi, over 2.01 crore applications were submitted by Dec 20, 2026. Leading districts include Prayagraj, Sitapur (3L+), Lakhimpur Kheri, Agra, Jaunpur, Bareilly, Kushinagar, Hardoi, Gorakhpur & Azamgarh."
+      }
+    },
+    {
       date: { hi: "22 दिसंबर 2026 (संभावित)", en: "22 December 2026 (Expected)" },
       tag: { hi: "प्रथम किस्त DBT", en: "Phase-1 DBT Update" },
       title: {
@@ -531,6 +543,16 @@ window.KAMAL_DATA = {
       a: {
         hi: "नहीं। cmkamal.up.gov.in पर ऑनलाइन फॉर्म सफलतापूर्वक सबमिट हो जाने के बाद अलग से कहीं हार्ड कॉपी या रसीद जमा करने की ज़रूरत नहीं है — सत्यापन (Verification) ऑनलाइन स्तर पर ही होता है। अपनी CMKAMAL आवेदन संख्या सुरक्षित रखें, पोर्टल पर स्टेटस चेक करते रहें और बैंक खाते में DBT (आधार सीडिंग) चालू रखें। केवल ऑफलाइन कागज़ी फॉर्म भरने या स्टेटस में त्रुटि/नाम मिसमैच होने पर ही CSC, ग्राम पंचायत सचिवालय/नगर निकाय या ब्लॉक/तहसील (BDO/SDM) में संपर्क करना होता है।",
         en: "No. After successfully submitting the online form on cmkamal.up.gov.in, you do not need to submit a hard copy or receipt anywhere — verification is handled online. Keep your CMKAMAL acknowledgment number safe, check your status periodically, and ensure DBT (Aadhaar seeding) is active in your bank account. Offline visits to CSC, Gram Panchayat/Urban Local Body, or Block/Tehsil (BDO/SDM) are only needed if you filled a paper form or if your status shows an error or name mismatch."
+      }
+    },
+    {
+      q: {
+        hi: "12. CM कमल योजना में अब तक कुल कितने फॉर्म भरे गए हैं और जिलेवार आंकड़े क्या हैं?",
+        en: "12. How many forms have been submitted in CM Kamal Yojana so far and what is the district-wise data?"
+      },
+      a: {
+        hi: "मीडिया रिपोर्ट्स (20 दिसंबर 2026) के अनुसार यूपी में अब तक 2.01 करोड़ से अधिक आवेदन भरे जा चुके हैं। प्रमुख जिलों में प्रयागराज, सीतापुर (3 लाख+ रजिस्ट्रेशन), लखीमपुर खीरी, आगरा, जौनपुर, बरेली, कुशीनगर, हरदोई, गोरखपुर और आजमगढ़ आगे रहे हैं (अलीगढ़ में ~60 हजार व रायबरेली में ~35 हजार रिपोर्टेड)। सभी 75 जिलों का ताज़ा आधिकारिक डेटा अभी सार्वजनिक पोर्टल पर उपलब्ध नहीं है — सटीक स्थिति के लिए cmkamal.up.gov.in या जिला कार्यालय देखें।",
+        en: "Per Dec 20, 2026 media reports, over 2.01 crore applications have been submitted across Uttar Pradesh. Leading districts include Prayagraj, Sitapur (3L+ registrations), Lakhimpur Kheri, Agra, Jaunpur, Bareilly, Kushinagar, Hardoi, Gorakhpur, and Azamgarh (Aligarh ~60k, Raebareli ~35k reported). Full real-time data for all 75 districts is not yet public; check cmkamal.up.gov.in or district offices for official figures."
       }
     }
   ],

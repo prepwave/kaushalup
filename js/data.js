@@ -397,15 +397,15 @@ window.KAMAL_DATA = {
       }
     },
     {
-      date: { hi: "25 दिसंबर 2026 (लक्ष्य)", en: "25 December 2026 (Target)" },
-      tag: { hi: "प्रथम किस्त DBT", en: "Phase-1 DBT Target" },
+      date: { hi: "22 दिसंबर 2026 (संभावित)", en: "22 December 2026 (Expected)" },
+      tag: { hi: "प्रथम किस्त DBT", en: "Phase-1 DBT Update" },
       title: {
-        hi: "अटल बिहारी वाजपेयी जयंती के अवसर पर ₹10,000 प्रथम किस्त वितरण का लक्ष्य",
-        en: "Target to Disburse ₹10,000 First Installment Around 25 Dec 2026"
+        hi: "वाराणसी नारी शक्ति सम्मेलन से 22 दिसंबर को ₹10,000 प्रथम किस्त जारी होने की संभावना",
+        en: "₹10,000 First Installment Expected on 22 Dec 2026 from Varanasi"
       },
       text: {
-        hi: "राज्य सरकार का लक्ष्य पात्र व सत्यापित लाभार्थियों के बैंक खातों में 25 दिसंबर से पहले प्रथम चरण की ₹10,000 राशि भेजना है।",
-        en: "The state government aims to initiate the first ₹10,000 DBT transfer to verified beneficiaries ahead of December 25."
+        hi: "मीडिया रिपोर्ट्स के अनुसार प्रधानमंत्री नरेंद्र मोदी 22 दिसंबर 2026 को वाराणसी से पात्र महिलाओं के खाते में ₹10,000 की पहली किस्त (DBT) भेज सकते हैं।",
+        en: "Per reports, PM Narendra Modi may initiate the ₹10,000 first DBT installment from Varanasi on Dec 22, 2026."
       }
     },
     {

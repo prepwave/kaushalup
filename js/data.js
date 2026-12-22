@@ -50,7 +50,7 @@ window.KAMAL_DATA = {
       stats: [
         { val: "11 दिस. 2026", lbl: { hi: "आधिकारिक घोषणा तिथि", en: "Announcement Date" } },
         { val: "14 दिस. 2026", lbl: { hi: "शिविर प्रारंभ (अपेक्षित)", en: "Camp Rollout Start (Expected)" } },
-        { val: "22 दिस. 2026", lbl: { hi: "प्रथम किस्त वितरण (संभावित)", en: "1st Installment (Expected)" } },
+        { val: "22 दिस. 2026", lbl: { hi: "प्रथम किस्त (₹10,000) जारी", en: "1st Installment (₹10,000) Released" } },
         { val: "₹0 (निःशुल्क)", lbl: { hi: "आवेदन शुल्क", en: "Application Fee" } }
       ]
     },
@@ -421,15 +421,15 @@ window.KAMAL_DATA = {
       }
     },
     {
-      date: { hi: "22 दिसंबर 2026 (संभावित)", en: "22 December 2026 (Expected)" },
-      tag: { hi: "प्रथम किस्त DBT", en: "Phase-1 DBT Update" },
+      date: { hi: "22 दिसंबर 2026 (पैसा जारी ✅)", en: "22 December 2026 (Payment Released ✅)" },
+      tag: { hi: "₹10,000 DBT शुरू", en: "₹10,000 DBT Started" },
       title: {
-        hi: "वाराणसी नारी शक्ति सम्मेलन से 22 दिसंबर को ₹10,000 प्रथम किस्त जारी होने की संभावना",
-        en: "₹10,000 First Installment Expected on 22 Dec 2026 from Varanasi"
+        hi: "वाराणसी से CM कमल योजना की ₹10,000 पहली किस्त जारी — खातों में पैसा आना शुरू",
+        en: "CM Kamal Yojana ₹10,000 First Installment Released from Varanasi — DBT Started"
       },
       text: {
-        hi: "मीडिया रिपोर्ट्स के अनुसार प्रधानमंत्री नरेंद्र मोदी 22 दिसंबर 2026 को वाराणसी से पात्र महिलाओं के खाते में ₹10,000 की पहली किस्त (DBT) भेज सकते हैं।",
-        en: "Per reports, PM Narendra Modi may initiate the ₹10,000 first DBT installment from Varanasi on Dec 22, 2026."
+        hi: "22 दिसंबर 2026 को वाराणसी के संपूर्णानंद संस्कृत विश्वविद्यालय (नारी सम्मान कार्यक्रम) से पीएम नरेंद्र मोदी व सीएम योगी ने ₹10,000 की पहली किस्त (DBT) जारी की। सत्यापित लाभार्थी बैंक SMS, PFMS पोर्टल और cmkamal.up.gov.in पर स्टेटस चेक करें।",
+        en: "On Dec 22, 2026, PM Modi & CM Yogi launched the ₹10,000 first DBT installment from Varanasi's Nari Samman program. Verified applicants can check status via bank SMS, PFMS, and cmkamal.up.gov.in."
       }
     },
     {
@@ -575,6 +575,16 @@ window.KAMAL_DATA = {
       a: {
         hi: "मीडिया रिपोर्ट्स (दिसंबर 2026) के अनुसार यूपी सरकार ने पूरक बजट में ₹12,500 करोड़ के प्रावधान के तहत पात्र किसानों को सालाना ₹5,000 (PM-KISAN ₹6,000 के साथ कुल ₹11,000) देने का प्रस्ताव रखा है। अभी आधिकारिक अधिसूचना व भुगतान तिथि जारी नहीं हुई है — अपनी Farmer ID (फार्मर रजिस्ट्री), PM-KISAN e-KYC और आधार-सीडेड बैंक खाता तैयार रखें।",
         en: "Per Dec 2026 reports, UP's supplementary budget includes a ₹12,500 Cr proposal to provide ₹5,000/year to eligible farmers (₹11,000 total with PM-KISAN). Official notification and payout dates are awaited — keep Farmer ID (Registry), PM-KISAN e-KYC, and Aadhaar-seeded bank account ready."
+      }
+    },
+    {
+      q: {
+        hi: "14. CM कमल योजना के ₹10,000 खाते में आए या नहीं, कैसे चेक करें?",
+        en: "14. How to check if ₹10,000 under CM Kamal Yojana has been credited to my bank account?"
+      },
+      a: {
+        hi: "22 दिसंबर 2026 से वाराणसी से ₹10,000 की पहली किस्त (DBT) भेजी जाने लगी है। जांच के 3 तरीके हैं: (1) अपने आधार-सीडेड बैंक खाते का SMS, पासबुक या UPI ऐप बैलेंस चेक करें, (2) PFMS पोर्टल (DBT Status Tracker) पर Beneficiary Validation / Payment Status देखें, या (3) cmkamal.up.gov.in पर आवेदन की स्थिति जांचें। यदि फॉर्म स्वीकृत होने के बाद भी पैसा न दिखे, तो बैंक में NPCI/आधार सीडिंग सुनिश्चित करें और बैच प्रोसेसिंग का इंतजार करें।",
+        en: "The ₹10,000 first DBT installment started rolling out from Varanasi on Dec 22, 2026. Check via: (1) Bank SMS, passbook, or UPI balance for your Aadhaar-seeded account, (2) PFMS DBT Status Tracker, or (3) Application Status on cmkamal.up.gov.in. If approved but not yet credited, confirm NPCI/Aadhaar seeding with your bank and allow time for batch processing."
       }
     }
   ],

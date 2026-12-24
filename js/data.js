@@ -397,18 +397,6 @@ window.KAMAL_DATA = {
       }
     },
     {
-      date: { hi: "21 दिसंबर 2026 (नया किसान अपडेट)", en: "21 December 2026 (New Farmer Update)" },
-      tag: { hi: "किसान ₹5,000 प्रस्ताव", en: "Farmers ₹5,000 Proposal" },
-      title: {
-        hi: "UP के किसानों को मिल सकते हैं ₹5,000 — पूरक बजट में ₹12,500 करोड़ का प्रावधान",
-        en: "UP Farmers May Get ₹5,000 — ₹12,500 Crore Provision in Supplementary Budget"
-      },
-      text: {
-        hi: "मीडिया रिपोर्ट्स के अनुसार CM किसान कल्याण योजना प्रस्ताव के तहत पात्र किसानों को सालाना ₹5,000 (PM-KISAN के साथ कुल ₹11,000) दिए जाने की चर्चा है। अभी यह प्रस्ताव स्तर पर है; Farmer ID / फार्मर रजिस्ट्री व DBT बैंक खाता तैयार रखें।",
-        en: "Per media reports, a ₹5,000 annual grant for UP farmers (₹11,000 combined with PM-KISAN) is at the proposal/budget stage. Keep Farmer ID/Registry and DBT bank seeding ready while awaiting official orders."
-      }
-    },
-    {
       date: { hi: "20 दिसंबर 2026 (ताजा आंकड़े)", en: "20 December 2026 (Latest Stats)" },
       tag: { hi: "2.01 करोड़+ आवेदन", en: "2.01 Crore+ Applications" },
       title: {
@@ -503,8 +491,8 @@ window.KAMAL_DATA = {
         en: "6. Has a dedicated official online portal been launched?"
       },
       a: {
-        hi: "हाँ, आधिकारिक सरकारी पोर्टल https://cmkamal.up.gov.in/ एवं ऑनलाइन आवेदन लिंक https://cmkamal.up.gov.in/Apply/Aavedan.aspx लाइव है। पोर्टल पर 4 चरणों (आधार UIDAI e-KYC, वोटर आईडी EPIC/फॉर्म-6 सत्यापन, पता व व्यवसाय सेक्टर चयन, और स्व-घोषणा + मोबाइल OTP) से आवेदन किया जा सकता है।",
-        en: "Yes, the official UP Government portal is live at https://cmkamal.up.gov.in/ (online form: https://cmkamal.up.gov.in/Apply/Aavedan.aspx). You can apply in 4 steps: Aadhaar UIDAI e-KYC, Voter ID EPIC/Form-6 verification, address & business sector selection, and self-declaration + mobile OTP."
+        hi: "हाँ, आधिकारिक सरकारी पोर्टल https://cmkamal.up.gov.in/ एवं ऑनलाइन आवेदन लिंक https://cmkamal.up.gov.in/Apply/Aavedan.aspx लाइव है। पोर्टल पर 5 चरणों (1. आधार UIDAI e-KYC, 2. वोटर आईडी EPIC/फॉर्म-6 सत्यापन, 3. पता व व्यवसाय सेक्टर चयन, 4. 8-बिंदु स्व-घोषणा + मोबाइल OTP, और 5. आधार eSign व अंतिम सबमिशन) से आवेदन किया जा सकता है।",
+        en: "Yes, the official UP Government portal is live at https://cmkamal.up.gov.in/ (online form: https://cmkamal.up.gov.in/Apply/Aavedan.aspx). You can apply in 5 steps: 1. Aadhaar UIDAI e-KYC, 2. Voter ID EPIC/Form-6 verification, 3. Address & business sector selection, 4. 8-point self-declaration + mobile OTP, and 5. Aadhaar eSign & final submission."
       }
     },
     {
@@ -569,18 +557,8 @@ window.KAMAL_DATA = {
     },
     {
       q: {
-        hi: "13. क्या UP के किसानों को भी ₹5,000 दिए जा रहे हैं (CM किसान कल्याण योजना)?",
-        en: "13. Are UP farmers also being given ₹5,000 (CM Kisan Kalyan Yojana)?"
-      },
-      a: {
-        hi: "मीडिया रिपोर्ट्स (दिसंबर 2026) के अनुसार यूपी सरकार ने पूरक बजट में ₹12,500 करोड़ के प्रावधान के तहत पात्र किसानों को सालाना ₹5,000 (PM-KISAN ₹6,000 के साथ कुल ₹11,000) देने का प्रस्ताव रखा है। अभी आधिकारिक अधिसूचना व भुगतान तिथि जारी नहीं हुई है — अपनी Farmer ID (फार्मर रजिस्ट्री), PM-KISAN e-KYC और आधार-सीडेड बैंक खाता तैयार रखें।",
-        en: "Per Dec 2026 reports, UP's supplementary budget includes a ₹12,500 Cr proposal to provide ₹5,000/year to eligible farmers (₹11,000 total with PM-KISAN). Official notification and payout dates are awaited — keep Farmer ID (Registry), PM-KISAN e-KYC, and Aadhaar-seeded bank account ready."
-      }
-    },
-    {
-      q: {
-        hi: "14. CM कमल योजना के ₹10,000 खाते में आए या नहीं, कैसे चेक करें?",
-        en: "14. How to check if ₹10,000 under CM Kamal Yojana has been credited to my bank account?"
+        hi: "13. CM कमल योजना के ₹10,000 खाते में आए या नहीं, कैसे चेक करें?",
+        en: "13. How to check if ₹10,000 under CM Kamal Yojana has been credited to my bank account?"
       },
       a: {
         hi: "22 दिसंबर 2026 से वाराणसी से ₹10,000 की पहली किस्त (DBT) भेजी जाने लगी है। जांच के 3 तरीके हैं: (1) अपने आधार-सीडेड बैंक खाते का SMS, पासबुक या UPI ऐप बैलेंस चेक करें, (2) PFMS पोर्टल (DBT Status Tracker) पर Beneficiary Validation / Payment Status देखें, या (3) cmkamal.up.gov.in पर आवेदन की स्थिति जांचें। यदि फॉर्म स्वीकृत होने के बाद भी पैसा न दिखे, तो बैंक में NPCI/आधार सीडिंग सुनिश्चित करें और बैच प्रोसेसिंग का इंतजार करें।",
@@ -589,241 +567,6 @@ window.KAMAL_DATA = {
     }
   ],
 
-  adSlotLabels: {
-    all: { hi: "सभी स्लॉट्स (Auto-Rotate)", en: "All Slots (Auto-Rotate)" },
-    top: { hi: "1. शीर्ष विज्ञापन (Top Header)", en: "1. Top Leaderboard" },
-    "below-hero": { hi: "2. हीरो के नीचे / सीएम बैनर के ऊपर", en: "2. Below Hero / Above CM Banner" },
-    "in-dates": { hi: "3. शुभारंभ व महत्वपूर्ण तिथियों के बीच", en: "3. Between Launch Info & Dates" },
-    "mid-info": { hi: "4. महत्वपूर्ण जानकारी व परिचय के बीच", en: "4. Between Info & About Scheme" },
-    "between-about-benefits": { hi: "5. परिचय व योजना लाभ के बीच", en: "5. Between About & Benefits" },
-    "between-benefits-eligibility": { hi: "6. लाभ व पात्रता के बीच", en: "6. Between Benefits & Eligibility" },
-    "between-eligibility-docs": { hi: "7. पात्रता व दस्तावेज के बीच", en: "7. Between Eligibility & Documents" },
-    "between-docs-apply": { hi: "8. दस्तावेज व आवेदन प्रक्रिया के बीच", en: "8. Between Documents & Apply" },
-    "sidebar-1": { hi: "9. साइडबार विज्ञापन 1", en: "9. Sidebar Ad 1" },
-    "sidebar-2": { hi: "10. साइडबार विज्ञापन 2", en: "10. Sidebar Ad 2" },
-    "pre-gallery": { hi: "11. आवेदन व गैलरी के मध्य", en: "11. Between Apply & Gallery" },
-    "in-gallery": { hi: "12. इमेज गैलरी के बीच", en: "12. Inside Image Gallery" },
-    "between-gallery-video": { hi: "13. फोटो व वीडियो गैलरी के बीच", en: "13. Between Photo & Video Gallery" },
-    "in-video": { hi: "14. वीडियो कार्ड्स के बीच", en: "14. Between Video Cards" },
-    "between-video-news": { hi: "15. वीडियो व ताजा समाचार के बीच", en: "15. Between Videos & Announcements" },
-    "pre-faq": { hi: "16. FAQ से पहले", en: "16. Before FAQ Section" },
-    "between-faq-links": { hi: "17. FAQ व महत्वपूर्ण लिंक के बीच", en: "17. Between FAQ & Links" },
-    "between-links-contact": { hi: "18. लिंक व संपर्क जानकारी के बीच", en: "18. Between Links & Contact" },
-    "above-footer": { hi: "19. फुटर के ऊपर", en: "19. Above Footer" },
-    "sticky-mobile": { hi: "20. स्टिकी मोबाइल बार", en: "20. Sticky Mobile Bar" }
-  },
-
-  defaultAds: [
-    {
-      id: "ad-dbt-seed",
-      type: "native-service",
-      slot: "top",
-      theme: "emerald",
-      active: true,
-      icon: "🏦",
-      sponsor: { hi: "बैंकिंग सहायता / विज्ञापन", en: "Banking Help / Sponsored" },
-      title: {
-        hi: "DBT पाने के लिए बैंक खाते में Aadhaar NPCI मैपिंग जांचें",
-        en: "Check Aadhaar NPCI Bank Seeding Before Applying for DBT"
-      },
-      desc: {
-        hi: "₹10,000 प्रथम किस्त के लिए आधार-सीडेड सक्रिय बचत खाता आवश्यक है। अपनी बैंक शाखा या NPCI पोर्टल से स्टेटस जांचें।",
-        en: "An Aadhaar-seeded active savings account is essential for ₹10,000 DBT. Verify your mapping via UIDAI/bank."
-      },
-      ctaText: { hi: "दस्तावेज जांचें", en: "Check Documents" },
-      url: "#documents"
-    },
-    {
-      id: "ad-skill-india",
-      type: "image-banner",
-      slot: "below-hero",
-      theme: "dark",
-      active: true,
-      icon: "🧵",
-      image: "assets/images/women-shg-india.jpg",
-      sponsor: { hi: "कौशल विकास / विज्ञापन", en: "Skill Training / Sponsored" },
-      title: {
-        hi: "सिलाई, डेयरी, ब्यूटी पार्लर व फूड प्रोसेसिंग निःशुल्क प्रशिक्षण गाइड",
-        en: "Free Tailoring, Dairy, Beauty & Food Processing Skill Training Guide"
-      },
-      desc: {
-        hi: "दूसरी किस्त ₹10,000 प्राप्त करने हेतु कौशल प्रशिक्षण और व्यवसाय चयन की पूरी जानकारी व जन शिक्षण संस्थान सूची देखें।",
-        en: "Explore Skill India & JSS trade centers required before Phase-2 ₹10,000 release."
-      },
-      ctaText: { hi: "लाभ व ट्रेड्स देखें", en: "Explore Trades" },
-      url: "#benefits"
-    },
-    {
-      id: "ad-voter-check",
-      type: "text-alert",
-      slot: "mid-info",
-      theme: "light",
-      active: true,
-      icon: "🗳️",
-      sponsor: { hi: "नागरिक सेवा / विज्ञापन", en: "Citizen Service / Sponsored" },
-      title: {
-        hi: "UP वोटर लिस्ट में अपना नाम ऑनलाइन सत्यापित करें (पात्रता हेतु अनिवार्य)",
-        en: "Verify Your Name in UP Voter List Online (Mandatory for Eligibility)"
-      },
-      desc: {
-        hi: "मुख्य निर्वाचन अधिकारी उत्तर प्रदेश (ceouttarpradesh.nic.in) पोर्टल पर EPIC नंबर से नाम जांचें और प्रिंट निकालें।",
-        en: "Check your UP electoral roll entry with EPIC number on ceouttarpradesh.nic.in."
-      },
-      ctaText: { hi: "वोटर पोर्टल खोलें ↗", en: "Open Voter Portal ↗" },
-      url: "https://ceouttarpradesh.nic.in/"
-    },
-    {
-      id: "ad-csc-sidebar",
-      type: "native-service",
-      slot: "sidebar-1",
-      theme: "light",
-      active: true,
-      icon: "🖥️",
-      image: "assets/images/lok-bhavan-up.jpg",
-      sponsor: { hi: "CSC सेवा केंद्र / विज्ञापन", en: "CSC Service / Sponsored" },
-      title: {
-        hi: "निवास व आय प्रमाण पत्र ऑनलाइन आवेदन (e-District UP)",
-        en: "UP Domicile & Certificate Services via e-District / CSC"
-      },
-      desc: {
-        hi: "शिविर में जाने से पहले उत्तर प्रदेश निवास प्रमाण पत्र व आधार अपडेट तैयार रखें। नजदीकी CSC केंद्र से मदद लें।",
-        en: "Keep UP domicile certificate & updated Aadhaar ready via nearest CSC or e-District."
-      },
-      ctaText: { hi: "e-District देखें ↗", en: "Visit e-District ↗" },
-      url: "https://edistrict.up.gov.in/"
-    },
-    {
-      id: "ad-shg-loan-sidebar",
-      type: "image-banner",
-      slot: "sidebar-2",
-      theme: "dark",
-      active: true,
-      icon: "💼",
-      image: "assets/images/women-shg-conference.jpg",
-      sponsor: { hi: "उद्यम ऋण / विज्ञापन", en: "Enterprise Credit / Sponsored" },
-      title: {
-        hi: "₹5–10 लाख सूक्ष्म उद्यम ऋण एवं प्रोजेक्ट रिपोर्ट सहायता",
-        en: "₹5–10 Lakh Micro-Enterprise Loan & Project Report Guide"
-      },
-      desc: {
-        hi: "सिलाई यूनिट, मसाला पैकेजिंग, किराना व डेयरी व्यवसाय के लिए सरल प्रोजेक्ट प्लान और बैंक लोन तैयारी।",
-        en: "Prepare clean project reports for tailoring, dairy, retail & food processing loans."
-      },
-      ctaText: { hi: "आवेदन प्रक्रिया देखें", en: "See Apply Steps" },
-      url: "#how-to-apply"
-    },
-    {
-      id: "ad-pre-gallery-kit",
-      type: "native-service",
-      slot: "pre-gallery",
-      theme: "emerald",
-      active: true,
-      icon: "⚙️",
-      sponsor: { hi: "उद्यम उपकरण / विज्ञापन", en: "Business Tools / Sponsored" },
-      title: {
-        hi: "महिला स्वरोजगार स्टार्टअप किट: सिलाई मशीन, डेयरी व पापड़ मेकिंग गाइड",
-        en: "Women Startup Kits: Sewing Machines, Dairy & Food Processing Tools"
-      },
-      desc: {
-        hi: "₹10,000 प्रथम किस्त से शुरू किए जा सकने वाले कम लागत के 10 लाभदायक लघु व्यवसाय आइडिया जानें।",
-        en: "Explore 10 low-cost micro-business ideas you can start with ₹10,000 initial capital."
-      },
-      ctaText: { hi: "वीडियो गाइड देखें", en: "Watch Video Guides" },
-      url: "#video-gallery"
-    },
-    {
-      id: "ad-in-gallery-promo",
-      type: "image-banner",
-      slot: "in-gallery",
-      theme: "light",
-      active: true,
-      icon: "🏛️",
-      image: "assets/images/lok-bhavan-up.jpg",
-      sponsor: { hi: "यूपी सूचना / विज्ञापन", en: "UP Info / Sponsored" },
-      title: {
-        hi: "आधिकारिक घोषणाओं के लिए UP CMO पोर्टल फॉलो करें",
-        en: "Follow Official UP CMO Portal for Verified Circulars"
-      },
-      desc: {
-        hi: "अफवाहों से बचें और केवल सत्यापित सरकारी आदेश व प्रेस विज्ञप्ति ही देखें।",
-        en: "Avoid rumors and check verified UP Government press releases directly."
-      },
-      ctaText: { hi: "महत्वपूर्ण लिंक", en: "Important Links" },
-      url: "#important-links"
-    },
-    {
-      id: "ad-in-video-promo",
-      type: "video-promo",
-      slot: "in-video",
-      theme: "dark",
-      active: true,
-      icon: "▶️",
-      videoId: "u2e6c8Lc694",
-      sponsor: { hi: "स्पॉन्सर्ड वीडियो / विज्ञापन", en: "Sponsored Video / Ad" },
-      title: {
-        hi: "स्टेप-बाय-स्टेप: CM कमल योजना में आवेदन व दस्तावेज तैयारी वीडियो",
-        en: "Step-by-Step Video: CM Kamal Yojana Application & Document Prep"
-      },
-      desc: {
-        hi: "आवेदन से पहले किन दस्तावेजों की जांच जरूरी है? यह पूरा वीडियो गाइड देखें।",
-        en: "Watch this detailed walkthrough on document checks before visiting camps."
-      },
-      ctaText: { hi: "वीडियो प्ले करें ▶", en: "Play Promo ▶" },
-      url: "https://www.youtube.com/watch?v=u2e6c8Lc694"
-    },
-    {
-      id: "ad-pre-faq-alert",
-      type: "text-alert",
-      slot: "pre-faq",
-      theme: "light",
-      active: true,
-      icon: "🛡️",
-      sponsor: { hi: "सुरक्षा सलाह / विज्ञापन", en: "Safety Advisory / Ad" },
-      title: {
-        hi: "मुफ्त आवेदन: किसी भी एजेंट या फर्जी वेबसाइट को ₹1 भी न दें",
-        en: "Zero-Fee Registration: Never Pay Agents or Fake Portals"
-      },
-      desc: {
-        hi: "कोई भी अनजान लिंक आपसे रजिस्ट्रेशन फीस मांगे तो तुरंत यूपी हेल्पलाइन 1076 पर सूचित करें।",
-        en: "If any portal asks for a registration fee or OTP, report immediately to 1076."
-      },
-      ctaText: { hi: "FAQ पढ़ें", en: "Read FAQs" },
-      url: "#faq"
-    },
-    {
-      id: "ad-above-footer-custom",
-      type: "native-service",
-      slot: "above-footer",
-      theme: "emerald",
-      active: true,
-      icon: "📢",
-      sponsor: { hi: "कस्टम एड / पोर्टल टूल", en: "Custom Ad / Portal Tool" },
-      title: {
-        hi: "क्या आप इस वेबसाइट पर अपना खुद का Ad (Banner / AdSense / Service) चलाना चाहते हैं?",
-        en: "Want to Run Your Own Custom Ads (Banner / AdSense / Native) Here?"
-      },
-      desc: {
-        hi: "नीचे दिए गए ‘Custom Ad Manager’ से आप अभी अपने इमेज बैनर, HTML कोड या उपयोगी सेवा विज्ञापन लाइव चला सकते हैं।",
-        en: "Use the Custom Ad Manager below to publish image banners, HTML snippets, or service cards live."
-      },
-      ctaText: { hi: "अपना Ad चलाएं ↓", en: "Launch Ad Manager ↓" },
-      url: "#ad-manager"
-    },
-    {
-      id: "ad-sticky-mobile-default",
-      type: "sticky-mobile",
-      slot: "sticky-mobile",
-      theme: "light",
-      active: true,
-      icon: "📱",
-      sponsor: { hi: "विज्ञापन", en: "AD" },
-      title: {
-        hi: "आवेदन निःशुल्क है • नजदीकी CSC / ग्राम सचिवालय शिविर जानकारी देखें",
-        en: "Free Registration • Check Nearest CSC & Gram Sachivalaya Info"
-      },
-      desc: { hi: "", en: "" },
-      ctaText: { hi: "देखें", en: "View" },
-      url: "#how-to-apply"
-    }
-  ]
+  adSlotLabels: {},
+  defaultAds: []
 };

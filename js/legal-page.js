@@ -68,7 +68,7 @@
       contactForm.addEventListener("submit", (e) => {
         e.preventDefault();
         const cfg = window.SITE_CONFIG || {};
-        const to = cfg.contactEmail || "prepwave.pushpushpendra@gmail.com";
+        const to = cfg.contactEmail || "prepwave.pushpendra@gmail.com";
         const name = (document.getElementById("contactName").value || "").trim();
         const email = (document.getElementById("contactEmailInput").value || "").trim();
         const subject = (document.getElementById("contactSubject").value || "").trim();

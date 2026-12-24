@@ -12,9 +12,9 @@ window.SITE_CONFIG = {
 
   // Indian Web Compliance (IT Rules 2021 & DPDP Act 2023)
   publisherName: "KaushalUP Editorial Team",
-  contactEmail: "support@kaushalup.in",
+  contactEmail: "prepwave.pushpushpendra@gmail.com",
   grievanceOfficerName: "Grievance Officer (KaushalUP Portal)",
-  grievanceEmail: "grievance@kaushalup.in",
+  grievanceEmail: "prepwave.pushpushpendra@gmail.com",
   grievanceAddress: "Uttar Pradesh, India",
   jurisdiction: "Uttar Pradesh, India",
 

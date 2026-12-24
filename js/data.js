@@ -26,7 +26,7 @@ window.KAMAL_DATA = {
       stats: [
         { val: "₹20,000", lbl: { hi: "कुल अनुदान (2 किस्तें: ₹10k + ₹10k)", en: "Total Grant (2 Phases: ₹10k + ₹10k)" } },
         { val: "₹5–10 लाख", lbl: { hi: "ब्याज व गारंटी-मुक्त बैंक ऋण", en: "Interest & Collateral-Free Loan" } },
-        { val: "3 करोड़+", lbl: { hi: "प्रथम चरण लक्षित महिलाएं", en: "Phase-1 Target Beneficiaries" } },
+        { val: "3 करोड़+", lbl: { hi: "कुल लक्षित महिलाएं (अनुमानित)", en: "Total Target Women (Est.)" } },
         { val: "18–60 वर्ष", lbl: { hi: "पात्र आयु सीमा (UP मतदाता)", en: "Eligible Age (UP Voter)" } }
       ]
     },
@@ -49,7 +49,7 @@ window.KAMAL_DATA = {
       ctaSecondary: { hi: "योगी जी गैलरी", en: "CM Yogi Gallery", href: "#cm-gallery" },
       stats: [
         { val: "11 दिस. 2026", lbl: { hi: "आधिकारिक घोषणा तिथि", en: "Announcement Date" } },
-        { val: "14 दिस. 2026", lbl: { hi: "शिविर प्रारंभ (अपेक्षित)", en: "Camp Rollout Start (Expected)" } },
+        { val: "15 दिस. 2026", lbl: { hi: "प्रथम चरण आवेदन प्रारंभ", en: "Phase-1 Application Start" } },
         { val: "22 दिस. 2026", lbl: { hi: "प्रथम किस्त (₹10,000) जारी", en: "1st Installment (₹10,000) Released" } },
         { val: "₹0 (निःशुल्क)", lbl: { hi: "आवेदन शुल्क", en: "Application Fee" } }
       ]
@@ -523,8 +523,8 @@ window.KAMAL_DATA = {
         en: "8. Can SHG members, BC Sakhis, and pension beneficiaries apply?"
       },
       a: {
-        hi: "हाँ, मीडिया रिपोर्ट्स के अनुसार SHG से जुड़ी महिलाएं, निराश्रित महिला/दिव्यांगजन पेंशन लाभार्थी, बीसी सखी, विद्युत सखी तथा संविदा/आउटसोर्स महिला कर्मी पात्रता शर्तें पूर्ण करने पर आवेदन कर सकती हैं।",
-        en: "Yes, per reports, women in SHGs, destitute/divyangjan pension beneficiaries, BC Sakhis, Vidyut Sakhis, and outsourced/contractual workers are eligible if they meet general norms."
+        hi: "हाँ, रिपोर्ट्स के अनुसार SHG से जुड़ी महिलाएं, निराश्रित/दिव्यांगजन पेंशन लाभार्थी, बीसी सखी व विद्युत सखी आवेदन कर सकती हैं (बशर्ते वे आधिकारिक पोर्टल के 8-बिंदु स्व-घोषणा नियमों को पूरा करती हों; सरकारी संविदा/आउटसोर्सिंग/मानदेय कर्मी स्व-घोषणा अनुसार अपात्र हैं)।",
+        en: "Yes, per reports, SHG members, destitute/divyangjan pensioners, BC Sakhis, and Vidyut Sakhis can apply provided they meet the official 8-point self-declaration norms (contractual/outsourced/honorarium government staff are excluded per the declaration)."
       }
     },
     {

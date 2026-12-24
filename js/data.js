@@ -8,7 +8,7 @@ window.KAMAL_DATA = {
   heroSlides: [
     {
       id: "slide-1",
-      image: "assets/images/lok-bhavan-up.jpg",
+      image: "assets/images/kaushalup-hero-guide.svg",
       pill: {
         hi: "उत्तर प्रदेश सरकार की नई महिला सशक्तिकरण पहल (घोषणा: 11 दिसंबर 2026)",
         en: "New UP Women Empowerment Initiative (Announced: 11 Dec 2026)"
@@ -18,21 +18,21 @@ window.KAMAL_DATA = {
         en: "CM Kamal Yojana (Mukhyamantri Karmasheel Atmanirbhar Mahila Labh Yojana) 2026"
       },
       subtitle: {
-        hi: "उत्तर प्रदेश की लगभग 3 करोड़ महिलाओं को स्वरोजगार, ₹20,000 की आर्थिक सहायता (दो किस्तों में) और ₹5 लाख से ₹10 लाख तक ब्याज-मुक्त एवं गारंटी-मुक्त ऋण का प्रावधान।",
+        hi: "22 दिसंबर को ₹10,000 प्रथम किस्त जारी (DD News रिपोर्ट अनुसार)। मीडिया रिपोर्ट्स व घोषणा अनुसार ₹20,000 सहायता व ₹5–10 लाख ऋण प्रस्ताव आधिकारिक शासनादेश (G.O.) के अधीन।",
         en: "Empowering ~3 crore women in Uttar Pradesh with ₹20,000 financial grant in two phases and collateral-free, interest-free loans from ₹5 lakh to ₹10 lakh."
       },
       ctaPrimary: { hi: "योजना की पूरी जानकारी देखें", en: "Explore Scheme Details", href: "#important-info" },
       ctaSecondary: { hi: "वीडियो गैलरी देखें", en: "Watch Video Gallery", href: "#video-gallery" },
       stats: [
-        { val: "₹20,000", lbl: { hi: "कुल अनुदान (2 किस्तें: ₹10k + ₹10k)", en: "Total Grant (2 Phases: ₹10k + ₹10k)" } },
-        { val: "₹5–10 लाख", lbl: { hi: "ब्याज व गारंटी-मुक्त बैंक ऋण", en: "Interest & Collateral-Free Loan" } },
-        { val: "3 करोड़+", lbl: { hi: "कुल लक्षित महिलाएं (अनुमानित)", en: "Total Target Women (Est.)" } },
+        { val: "₹20,000", lbl: { hi: "घोषित अनुदान (G.O. प्रतीक्षित)", en: "Announced Grant (G.O. Awaited)" } },
+        { val: "₹5–10 लाख", lbl: { hi: "प्रस्तावित ऋण (मीडिया रिपोर्ट)", en: "Proposed Loan (Media Reports)" } },
+        { val: "3 करोड़+", lbl: { hi: "लक्षित महिलाएं (मीडिया अनुमान)", en: "Target Women (Media Est.)" } },
         { val: "18–60 वर्ष", lbl: { hi: "पात्र आयु सीमा (UP मतदाता)", en: "Eligible Age (UP Voter)" } }
       ]
     },
     {
       id: "slide-2",
-      image: "assets/images/cm-yogi-varanasi-dev.jpg",
+      image: "assets/images/women-shg-conference.jpg",
       pill: {
         hi: "माननीय मुख्यमंत्री श्री योगी आदित्यनाथ जी द्वारा विधान परिषद में घोषणा",
         en: "Announced by Hon'ble CM Yogi Adityanath in UP Legislative Council"
@@ -80,7 +80,7 @@ window.KAMAL_DATA = {
     },
     {
       id: "slide-4",
-      image: "assets/images/cm-yogi-gorakhpur-yojana.jpg",
+      image: "assets/images/kaushalup-hero-guide.svg",
       pill: {
         hi: "ताजा समाचार एवं वीडियो कवरेज",
         en: "Latest News & Video Coverage"

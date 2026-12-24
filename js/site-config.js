@@ -5,8 +5,8 @@
  * Never commit real secret keys here (AdSense Publisher ID is public).
  */
 window.SITE_CONFIG = {
-  siteNameHi: "सीएम कमल योजना पोर्टल",
-  siteNameEn: "CM Kamal Yojana Portal",
+  siteNameHi: "KaushalUP • नागरिक सहायता गाइड",
+  siteNameEn: "KaushalUP • Independent Citizen Guide",
   siteUrl: "https://kaushalup.in",
 
   // Editorial Contact & Transparency

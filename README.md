@@ -1,25 +1,47 @@
-# CM Kamal Yojana – Independent Informational Portal
+# KaushalUP — Citizen & Skill Development Information Portal
 
-Independent frontend informational portal for **Mukhyamantri Karmasheel Atmanirbhar Mahila Labh Yojana (CM KAMAL Yojana)**, Uttar Pradesh.
+An independent bilingual (Hindi & English) informational web portal providing structured step-by-step guides on Uttar Pradesh citizen schemes, UPSDM skill training, Family ID, DBT Aadhaar seeding, and downloadable practice forms.
 
-## Disclaimer
-This is an independent informational portal and **NOT** an official government website. Unavailable official details are explicitly marked **"Information Not Verified" / "जानकारी सत्यापित नहीं है"**.
+**Live Website:** [kaushalup.in](https://kaushalup.in)
 
-## Features
-- Bilingual UI (**Hindi** primary with instant **English** toggle)
-- Full-width Hero Image & Announcement Sliders (auto-slide + touch swipe)
-- Comprehensive 17-topic scheme guide in exact 19-section homepage order
-- **माननीय मुख्यमंत्री श्री योगी आदित्यनाथ** portrait & filterable public-domain gallery (`GODL-India` / `CC0`) with Fullscreen Lightbox
-- **CM Kamal Yojana – Video Gallery** with verified YouTube embeds & category filters
-- Multi-type Live Random Ad Engine across 20 placements + Custom Ad Manager (`localStorage`) supporting Image Banners, Native Useful Cards, Text Alerts, YouTube Video Promos, Instagram Reel Ads, Sticky Mobile Bars, and HTML/AdSense Snippets
+> **Disclaimer:** KaushalUP is an independent informational portal and is not an official government website. It never collects Aadhaar numbers, bank details, OTPs, or payments.
 
-## Run Locally
-Serve the project folder with any static HTTP server (for example `npx serve .` or `python -m http.server 8181`) and open `http://localhost:8181/`.
+---
 
+## Highlights & Reach
 
-## Indian Web Compliance & Google AdSense Setup
-Before deploying to production:
-1. Update `js/site-config.js` with your live `siteUrl`, `contactEmail`, `grievanceEmail`, `publisherName`, and your Google AdSense `publisherId` (`ca-pub-...`) + `slots` (set `adsense.enabled: true`).
-2. Update `ads.txt`, `robots.txt`, and `sitemap.xml` with your real Google AdSense Publisher ID and live domain.
-3. Policy pages included for **IT Rules 2021**, **DPDP Act 2023**, and **Google AdSense**: `about.html`, `privacy-policy.html`, `terms.html`, `disclaimer.html`, and `contact.html`.
-4. To access the local demo Ad Manager studio in production, append `?admanager=1` to the URL.
+- **40,000+ website visits** achieved through structured content organization, technical SEO, and ongoing site maintenance.
+- **Security & Caching Headers**: Configured in `vercel.json` (`X-Content-Type-Options: nosniff`, `X-Frame-Options: SAMEORIGIN`, `Referrer-Policy`, `Permissions-Policy`).
+- **SEO & Discovery**: Clean URLs (`cleanUrls: true`), `robots.txt`, `sitemap.xml`, `ads.txt`, and semantic HTML across topic-specific guide pages.
+
+## Tech Stack
+
+- **Frontend**: Semantic HTML5, CSS3, Vanilla JavaScript
+- **Hosting & CDN**: Vercel (`vercel.json`)
+
+## Project Structure
+
+```text
+├── index.html                  # Main informational portal landing page
+├── guide-*.html                # Dedicated step-by-step citizen & skill guides
+├── downloads.html              # Practice forms & reference downloads
+├── about.html / contact.html   # Portal information & contact pages
+├── privacy-policy.html / terms.html / disclaimer.html
+├── css/                        # Stylesheets
+├── js/                         # Client-side interactivity
+├── assets/                     # Icons & static media
+├── robots.txt & sitemap.xml    # Search engine indexing
+└── vercel.json                 # Clean URLs & HTTP security headers
+```
+
+## Local Development
+
+Serve the static files locally with any HTTP server:
+
+```bash
+python -m http.server 4173
+```
+
+## Deployment
+
+Deployed directly on **Vercel** from the `main` branch using `vercel.json`.

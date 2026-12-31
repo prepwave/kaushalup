@@ -19,7 +19,7 @@ window.KAMAL_DATA = {
       },
       subtitle: {
         hi: "22 दिसंबर को ₹10,000 प्रथम किस्त जारी (DD News रिपोर्ट अनुसार)। मीडिया रिपोर्ट्स व घोषणा अनुसार ₹20,000 सहायता व ₹5–10 लाख ऋण प्रस्ताव आधिकारिक शासनादेश (G.O.) के अधीन।",
-        en: "Empowering ~3 crore women in Uttar Pradesh with ₹20,000 financial grant in two phases and collateral-free, interest-free loans from ₹5 lakh to ₹10 lakh."
+        en: "1st installment of ₹10,000 reported released on 22 Dec (per DD News). Reported ₹20,000 total assistance and ₹5–10 lakh loan proposals remain subject to official Government Order (G.O.)."
       },
       ctaPrimary: { hi: "योजना की पूरी जानकारी देखें", en: "Explore Scheme Details", href: "#important-info" },
       ctaSecondary: { hi: "वीडियो गैलरी देखें", en: "Watch Video Gallery", href: "#video-gallery" },
@@ -320,8 +320,8 @@ window.KAMAL_DATA = {
         en: "What is CM Kamal Yojana? Rules for ₹20,000 Grant & Loans up to ₹10 Lakh"
       },
       desc: {
-        hi: "सूक्ष्म उद्योग विस्तार के लिए ₹5 लाख से ₹10 लाख तक गारंटी-मुक्त ऋण और अपात्रता नियमों की जानकारी।",
-        en: "Explainer on collateral-free bank loans up to ₹10 lakh and family/taxpayer exclusion rules."
+        hi: "सूक्ष्म उद्योग विस्तार के लिए ₹5 लाख से ₹10 लाख तक प्रस्तावित ऋण और अपात्रता नियमों की मीडिया रिपोर्ट आधारित जानकारी।",
+        en: "Explainer on reported bank loans up to ₹10 lakh (subject to official G.O.) and family/taxpayer exclusion rules."
       }
     },
     {
@@ -451,8 +451,8 @@ window.KAMAL_DATA = {
         en: "2. How much financial assistance is provided under this scheme?"
       },
       a: {
-        hi: "पात्र महिलाओं को कुल ₹20,000 की आर्थिक सहायता दो किस्तों में (पहली किस्त ₹10,000 आवेदन स्वीकृति पर तथा दूसरी किस्त ₹10,000 कौशल प्रशिक्षण व व्यवसाय चयन के बाद) दी जाएगी। इसके अतिरिक्त व्यवसाय विस्तार के लिए ₹5 लाख से ₹10 लाख तक गारंटी-मुक्त व ब्याज-मुक्त बैंक ऋण की सुविधा भी घोषित है।",
-        en: "Eligible women receive a ₹20,000 grant in two phases (₹10,000 upon approval + ₹10,000 after trade selection and skill training), plus access to collateral-free, interest-free loans from ₹5 lakh to ₹10 lakh."
+        hi: "मीडिया रिपोर्ट्स अनुसार कुल ₹20,000 की आर्थिक सहायता दो किस्तों (₹10,000 प्रथम किस्त व ₹10,000 प्रशिक्षण के बाद) में और व्यवसाय विस्तार हेतु ₹5–10 लाख ऋण का उल्लेख है; अंतिम शर्तें व ब्याज नियम आधिकारिक शासनादेश (G.O.) के अधीन हैं।",
+        en: "Per media reports, total assistance of ₹20,000 in two phases and enterprise loans of ₹5–10 lakh have been discussed; final terms and interest conditions remain subject to the official Government Order (G.O.)."
       }
     },
     {
